@@ -8,7 +8,6 @@ I made it as the companion to [url=https://steamcommunity.com/sharedfiles/filede
 [list]
 [*]Requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2792731173]SFO: Grimhammer III[/url].
 [*]Mods that change the lord experience table will conflict.
-[*]This is a pre-release that hasn't been confirmed in a full campaign yet.
 [/list]
 
 Built by Claude Code, based on my design choices. Source: [url=https://github.com/vishwajeetv/witch-king-unbound]GitHub[/url]

@@ -3,6 +3,7 @@
 usage: python steam_publish.py STEAM_API64_DLL STEP
   create    make both items, hidden and empty, and save their ids in tools/steam_items.json
   upload    pack, thumbnail, title, description, tags and required items, for both; visibility stays as it is
+  text      only the title and description, for both; no new pack for subscribers to download
   gallery   replace the screenshots: the cover first, then the cards from docs/art/steam. Pictures added by hand are kept
   public    make both items public
 """
@@ -190,6 +191,11 @@ def main():
                     res = steam.submit(up, sys.argv[3] if len(sys.argv) > 3 else 'Update')
                     print('uploaded; Workshop agreement still to accept:', res.legal)
                 steam.require(ids[key], SFO)
+            elif step == 'text':
+                up = steam.start(ids[key])
+                steam.put('SetItemTitle', up, title)
+                steam.put('SetItemDescription', up, (REPO / 'docs' / text).read_text('utf-8'))
+                steam.submit(up, '')
             elif step == 'gallery':
                 cards = sorted((ART / 'steam').glob('*.jpg'))
                 files = [ART / 'cover.jpg', *(cards if key == 'main' else cards[:1])]

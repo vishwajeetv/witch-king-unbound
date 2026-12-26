@@ -23,7 +23,7 @@ Your Malekith gets stronger with every level. His spells evolve, and his regimen
 [*]Only a human-played Malekith gets the bonuses. An AI Malekith gets none, but shares the changed skill tree.
 [*]Campaign only. Custom battles stay as they are.
 [*]Mods that change Malekith's skill tree will conflict.
-[*]This is a pre-release. The numbers were checked against the game files, but a full campaign hasn't been confirmed yet. The mod writes witch_king_unbound_log.txt to the game folder; please attach it if something looks wrong.
+[*]The mod writes witch_king_unbound_log.txt to the game folder. Please attach it if something looks wrong.
 [/list]
 
 Built by Claude Code, based on my design choices. The pictures were generated with Nano Banana Pro and are not in-game screenshots. Source: [url=https://github.com/vishwajeetv/witch-king-unbound]GitHub[/url]

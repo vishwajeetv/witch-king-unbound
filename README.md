@@ -34,8 +34,6 @@ Malekith on Seraphon, without skills or items:
 
 Only a human-played Malekith gets the bonuses, in campaign. An AI Malekith gets none, though he shares the changed skill tree.
 
-**Status:** pre-release. The numbers were checked against the mod's and SFO's files, but a full campaign hasn't been confirmed yet.
-
 ## Install
 
 1. Subscribe to [SFO: Grimhammer III](https://steamcommunity.com/sharedfiles/filedetails/?id=2792731173). It's required.
