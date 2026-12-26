@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Witch King design system</title>
+<meta name="viewport" content="width=device-width">
+<link rel="icon" href="art/emblem.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;700&family=Grenze+Gotisch:wght@600;700&display=swap">
+<link rel="stylesheet" href="system.css">
+<style>
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.sw div{padding:96px 16px 18px;font:700 20px/1.25 var(--text)}.sw small{display:block;font:400 16px/1.4 var(--text)}
+</style>
+</head>
+<body>
+<section class="band night"><div class="in two" style="align-items:center"><div><p><a href="../index.html">Back to the mod</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863803038">Subscribe on Steam</a></p><h1 style="margin-top:20px">Cold, cruel, royal</h1><p class="lead">Every screen should feel like an audience with Malekith: violet darkness, moonlit steel edges and one fire burning in the middle of it.</p></div><img src="art/emblem.png" alt="The emblem: a horned iron crown-helm with burning eyes" width="420"></div></section>
+<section class="sw">
+  <div style="background:var(--night);color:var(--moon)">Night<small>#0e0a15, page ground</small></div>
+  <div style="background:var(--iron);color:var(--moon)">Iron<small>#1a1425, raised ground</small></div>
+  <div style="background:var(--royal);color:var(--moon)">Royal<small>#3c1c63, large fields</small></div>
+  <div style="background:var(--moon);color:var(--night)">Moon<small>#eeeaf5, headings, figures</small></div>
+  <div style="background:var(--frost);color:var(--night)">Frost<small>#c3bbd2, reading text</small></div>
+  <div style="background:var(--steel);color:var(--night)">Steel<small>#8d86a0, plain SFO</small></div>
+  <div style="background:var(--fire);color:var(--night)">Witchfire<small>#ff4f7b, what the mod adds</small></div>
+</section>
+<section class="band night"><div class="in two">
+  <div><h2>Type</h2><p style="font:600 64px/1 var(--display);color:var(--moon);margin:20px 0 4px">Grenze Gotisch 75</p><p>Titles, spell names and large figures. A blackletter sharpened into blades, still readable at 25px.</p><p style="font-size:26px;color:var(--moon);margin:20px 0 4px">Alegreya Sans</p><p>Everything read as a sentence, at 18px.</p></div>
+  <div><h2>Rules</h2><ul class="rows" style="margin-top:14px"><li><span>Witchfire</span><b>Only the mod and its controls</b></li><li><span>Steel</span><b>Always plain SFO</b></li><li><span>Light</span><b>Moon, from the upper right</b></li><li><span>Fields</span><b>Flat, edge to edge</b></li><li><span>Theme</span><b>Night only</b></li></ul></div>
+</div></section>
+<section class="band royal barb"><div class="in two">
+  <div><h2>Shapes</h2><p class="lead">Three shapes, all taken from Druchii armour. A barbed edge where one field meets the next, a blade cut on two opposite corners of plates and buttons, and a dagger-point gem for markers.</p><div class="gems" style="margin-top:24px"><i></i><i></i><i></i><i class="t"></i><i class="t"></i></div></div>
+  <div><h2>Components</h2><p style="margin:20px 0"><a class="btn" href="../index.html">Primary</a> <a class="btn" href="../index.html" style="background:var(--royal-deep);color:var(--moon)">Secondary</a></p>
+    <div class="ba"><span>Melee attack</span><span class="v"><s>65</s> → <b>87</b></span><div><i style="width:56%"></i><i class="after" style="width:76%"></i></div></div>
+    <div class="figs" style="margin-top:20px"><div><b>×5</b>lord and hero techs</div><div><b>+30%</b>weapon strength</div></div></div>
+</div></section>
+<section class="band night barb"><div class="in"><h2>Before and after</h2><p class="lead">No bonus is shown alone. Steel is the SFO value, witchfire is the value with the mod, and both start at zero. Spells pair their damage and blast circles the same way.</p><div class="spells gap" id="demo"></div></div></section>
+<script src="data.js"></script><script>document.getElementById('demo').innerHTML=WKU.spells.slice(0,2).map(s=>WKU.spell(s,50,'')).join('')</script>
+<div class="art" style="background-image:url(art/citadel.jpg)"><div class="in" style="width:100%"><h2>Art direction</h2><p class="lead">Painterly, sharp in silhouette, mostly shadow. Snow, black iron and purple cloth, with magenta fire only where there is power. No gore, no lettering. The cover keeps its left side empty for the title.</p></div></div>
+</body>
+</html>

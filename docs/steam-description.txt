@@ -1,0 +1,31 @@
+[h1]Witch King Unbound[/h1]
+[b]This is an UNOFFICIAL submod of SFO: Grimhammer III.[/b] The SFO team didn't make, endorse or review it. Please report problems here, not to them.
+
+Your Malekith gets stronger with every level. His spells evolve, and his regiments, heroes and technologies rise with him. I made it for fun: it's a power fantasy, not a balance patch.
+
+[b]Full before and after, with a level slider: [url=https://vishwajeetv.github.io/witch-king-unbound/]mod page[/url][/b]
+
+[h2]What changes[/h2]
+[list]
+[*][b]Malekith[/b] starts as SFO made him, then grows every level. On Seraphon he goes from 11,500 to 27,025 hit points by level 50, and to 40,250 by level 75.
+[*][b]Six spells[/b] that evolve twice. Doombolt becomes the Comet of Casandora, Bladewind the Purple Sun of Xereus, Chillwind becomes Soul Quench.
+[*][b]All 11 Dark Elf Regiments of Renown[/b] grow with him and with their own rank. They start 5 ranks higher and cost half the upkeep.
+[*][b]Heroes in his army[/b] are wounded instead of killed, and get tougher with every level he gains.
+[*][b]All 119 technologies[/b] help his armies. 69 are multiplied; the other 50 add a small bonus to every army.
+[*][b]A new skill tree[/b]: 11 new skills replace the campaign and Winds of Magic skills, and his chariot is gone.
+[*][b]Naggarond and Har Kaldra[/b] get recruitment, experience and defence bonuses in Immortal Empires.
+[/list]
+
+[h2]Good to know[/h2]
+[list]
+[*]Requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2792731173]SFO: Grimhammer III[/url]. It isn't made for Radious or the plain game.
+[*]Levels 51 to 75 need the separate [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3863803044]level 75 cap[/url].
+[*]Only a human-played Malekith gets the bonuses. An AI Malekith gets none, but shares the changed skill tree.
+[*]Campaign only. Custom battles stay as they are.
+[*]Mods that change Malekith's skill tree will conflict.
+[*]This is a pre-release. The numbers were checked against the game files, but a full campaign hasn't been confirmed yet. The mod writes witch_king_unbound_log.txt to the game folder; please attach it if something looks wrong.
+[/list]
+
+Built by Claude Code, based on my design choices. The pictures were generated with Nano Banana Pro and are not in-game screenshots. Source: [url=https://github.com/vishwajeetv/witch-king-unbound]GitHub[/url]
+
+All credit for SFO goes to the SFO team.

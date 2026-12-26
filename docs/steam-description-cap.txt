@@ -1,0 +1,14 @@
+[h1]Level 75 cap for SFO[/h1]
+[b]This is an UNOFFICIAL submod of SFO: Grimhammer III.[/b] The SFO team didn't make, endorse or review it. Please report problems here, not to them.
+
+Raises the lord level cap from 50 to 75, for every lord, in Immortal Empires and The Realm of Chaos. Each new level gives 1 skill point and costs 500 more experience than the one before, continuing SFO's own curve. Level 75 takes 904,500 experience in total; level 50 takes 392,000.
+
+I made it as the companion to [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3863803038]Witch King Unbound[/url], where Malekith keeps growing up to level 75. It also works without that mod.
+
+[list]
+[*]Requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2792731173]SFO: Grimhammer III[/url].
+[*]Mods that change the lord experience table will conflict.
+[*]This is a pre-release that hasn't been confirmed in a full campaign yet.
+[/list]
+
+Built by Claude Code, based on my design choices. Source: [url=https://github.com/vishwajeetv/witch-king-unbound]GitHub[/url]

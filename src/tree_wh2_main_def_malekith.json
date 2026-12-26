@@ -1,0 +1,2600 @@
+[
+ {
+  "node": "wh2_main_skill_node_def_malekith_mount_1",
+  "skill": "wh2_main_skill_def_malekith_mount_cold_one",
+  "name": "Cold One",
+  "tier": 4,
+  "indent": 0,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 6,
+  "auto_levels": [
+   [
+    6,
+    1
+   ]
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 6,
+    "effects": [
+     "Mount: Cold One"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_mount_2",
+  "skill": "wh2_main_skill_def_malekith_mount_cold_one_chariot",
+  "name": "Cold One Chariot",
+  "tier": 5,
+  "indent": 0,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 9,
+  "auto_levels": [
+   [
+    9,
+    1
+   ]
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 9,
+    "effects": [
+     "Mount: Cold One Chariot"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_mount_3",
+  "skill": "wh2_main_skill_def_malekith_mount_seraphon",
+  "name": "Seraphon",
+  "tier": 6,
+  "indent": 0,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 17,
+  "auto_levels": [
+   [
+    17,
+    1
+   ]
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 17,
+    "effects": [
+     "Mount: Seraphon"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_generic_1",
+  "skill": "wh2_main_skill_def_generic_sadistic",
+  "name": "Sadistic",
+  "tier": 7,
+  "indent": 0,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 3,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 3,
+    "effects": [
+     "Armour-piercing weapon damage: +12",
+     "Charge bonus: +5",
+     "Melee attack: +3"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_generic_2",
+  "skill": "wh2_main_skill_def_generic_eternal_hatred",
+  "name": "Eternal Hatred",
+  "tier": 8,
+  "indent": 0,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 5,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 5,
+    "effects": [
+     "Weapon strength: +10% when fighting against High Elves",
+     "Weapon strength: +6%"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_generic_3",
+  "skill": "wh2_main_skill_def_malekith_absolute_power",
+  "name": "Absolute Power",
+  "tier": 9,
+  "indent": 0,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 9,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 9,
+    "effects": [
+     "Passive ability: \"Hold the Line!\"",
+     "Character's aura leadership effect: +5",
+     "Leadership aura size: +100%"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_generic_4",
+  "skill": "wh2_main_skill_def_generic_ward_of_khaine",
+  "name": "Ward of Khaine",
+  "tier": 10,
+  "indent": 0,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 7,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 7,
+    "effects": [
+     "Missile resistance: 5%",
+     "Weapon strength: +5% when attacking"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 7,
+    "effects": [
+     "Missile resistance: 10%",
+     "Weapon strength: +10% when attacking"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 7,
+    "effects": [
+     "Missile resistance: 15%",
+     "Weapon strength: +15% when attacking"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_generic_5",
+  "skill": "wh2_main_skill_def_generic_ward_of_hekarti",
+  "name": "Ward of Hekarti",
+  "tier": 11,
+  "indent": 0,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 7,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 7,
+    "effects": [
+     "Spell resistance: 20%"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh3_main_skill_node_all_army_of_renown_legendary_lord",
+  "skill": "wh3_main_skill_all_army_of_renown_legendary_lord",
+  "name": "Army of Renown",
+  "tier": 28,
+  "indent": 0,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [
+   [
+    9,
+    1
+   ],
+   [
+    19,
+    2
+   ],
+   [
+    29,
+    3
+   ]
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 9,
+    "effects": [
+     "Regiments of Renown army capacity: +2 [character_to_force_own_alt_text]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 19,
+    "effects": [
+     "Regiments of Renown army capacity: +4 [character_to_force_own_alt_text]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 29,
+    "effects": [
+     "Regiments of Renown army capacity: +6 [character_to_force_own_alt_text]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh3_dlc24_skill_node_all_mentor_lord",
+  "skill": "wh3_main_skill_all_mentor_lord",
+  "name": "Mentor",
+  "tier": 30,
+  "indent": 0,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [
+   [
+    39,
+    1
+   ],
+   [
+    44,
+    2
+   ],
+   [
+    49,
+    3
+   ]
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 39,
+    "effects": [
+     "Character experience gain: +10% [general_to_character_own_forcewide_heroes_only]",
+     "Character will share +10% of experience earned between all other active Lords"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 44,
+    "effects": [
+     "Character experience gain: +20% [general_to_character_own_forcewide_heroes_only]",
+     "Character will share +20% of experience earned between all other active Lords"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 49,
+    "effects": [
+     "Character experience gain: +30% [general_to_character_own_forcewide_heroes_only]",
+     "Character will share +30% of experience earned between all other active Lords"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_unique_0",
+  "skill": "wh2_main_skill_def_malekith_tyrant_0",
+  "name": "Tyrant",
+  "tier": 0,
+  "indent": 1,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 11,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 11,
+    "effects": [
+     "Income from all buildings: +10% [faction_to_region_own]",
+     "public_order_effect: +2 [faction_to_province_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_unique_1_1",
+  "skill": "wh2_main_skill_def_malekith_tyrant_1",
+  "name": "Motivation Through Fear",
+  "tier": 1,
+  "indent": 1,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Income from slaves: +10% [faction_to_region_own]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Income from slaves: +20% [faction_to_region_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_unique_1_2",
+  "skill": "wh2_main_skill_def_malekith_tyrant_2",
+  "name": "Seditious or Sanguine",
+  "tier": 2,
+  "indent": 1,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Diplomatic relations: +10 with Dark Elves [character_to_faction_unseen]",
+     "Corruption: -10 [character_to_province_own_specific]",
+     "public_order_effect: +4 [character_to_province_own]",
+     "Corruption: -5 [character_to_province_any]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Diplomatic relations: +20 with Dark Elves [character_to_faction_unseen]",
+     "Corruption: -10 [character_to_province_any]",
+     "public_order_effect: +8 [character_to_province_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_unique_1_3",
+  "skill": "wh2_main_skill_def_malekith_tyrant_3",
+  "name": "Efforts Redoubled",
+  "tier": 3,
+  "indent": 1,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Construction time: -30% for all buildings [character_to_region_own_provincewide]",
+     "Construction cost: -10% for all buildings [character_to_region_own_provincewide]",
+     "Income from all buildings: +10% [character_to_region_own_provincewide]",
+     "Growth: +20 [character_to_province_own]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Construction time: -60% for all buildings [character_to_region_own_provincewide]",
+     "Construction cost: -20% for all buildings [character_to_region_own_provincewide]",
+     "Income from all buildings: +20% [character_to_region_own_provincewide]",
+     "Growth: +40 [character_to_province_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_unique_2",
+  "skill": "wh2_main_skill_def_malekith_warleader_1",
+  "name": "Warleader",
+  "tier": 4,
+  "indent": 1,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 11,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 11,
+    "effects": [
+     "Income from post-battle loot: +10% [faction_to_character_own]",
+     "Upkeep: -10% [faction_to_force_own]",
+     "Leadership: +5 [general_to_force_own]",
+     "Upkeep: -10% [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_unique_3_1",
+  "skill": "wh2_main_skill_def_malekith_warleader_2",
+  "name": "Scoured & Stripped",
+  "tier": 5,
+  "indent": 1,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Casualties captured post-battle: +25% [character_to_force_own_unseen]",
+     "Income from looting settlements: +25% [character_to_character_own_armytext]",
+     "Income from sacking settlements: +25% [character_to_character_own_armytext]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Casualties captured post-battle: +50% [character_to_force_own_unseen]",
+     "Income from looting settlements: +50% [character_to_character_own_armytext]",
+     "Income from sacking settlements: +50% [character_to_character_own_armytext]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_unique_3_2",
+  "skill": "wh2_main_skill_def_malekith_warleader_3",
+  "name": "Triumph of Evil",
+  "tier": 6,
+  "indent": 1,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Casualty replenishment rate: +5% [general_to_force_own]",
+     "Attrition: -25% casualties suffered from all attrition [general_to_force_own]",
+     "Lord recruit rank: +2 [faction_to_province_own_factionwide]",
+     "[HIDDEN - do not translate] Used to increase lord rank when replacing a lord (target the effect at forces factionwide) - use in conjunction with a shown effect that targets provinces factionwide [faction_to_force_own]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Casualty replenishment rate: +10% [general_to_force_own]",
+     "Attrition: -50% casualties suffered from all attrition [general_to_force_own]",
+     "Lord recruit rank: +4 [faction_to_province_own_factionwide]",
+     "[HIDDEN - do not translate] Used to increase lord rank when replacing a lord (target the effect at forces factionwide) - use in conjunction with a shown effect that targets provinces factionwide [faction_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_unique_3_3",
+  "skill": "wh2_main_skill_def_malekith_warleader_4",
+  "name": "Reach Equals Grasp",
+  "tier": 7,
+  "indent": 1,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Magic item drop chance from battle: +25% [character_to_force_own_unseen]",
+     "Income from post-battle loot: +25%",
+     "Magic item drop chance from battle: +25%"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Magic item drop chance from battle: +50%",
+     "Income from post-battle loot: +50%"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_combat_0",
+  "skill": "wh2_main_skill_def_combat_sea_dragon_cloak",
+  "name": "Sea Dragon Cloak",
+  "tier": 0,
+  "indent": 2,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Armour: +5"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_combat_1_1",
+  "skill": "wh2_dlc11_skill_all_lord_self_devastating_charge",
+  "name": "Devastating Charge",
+  "tier": 1,
+  "indent": 2,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Charge bonus: +15"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Charge bonus: +30"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_combat_1_2",
+  "skill": "wh2_dlc11_skill_all_lord_self_hard_to_hit",
+  "name": "Hard to Hit",
+  "tier": 2,
+  "indent": 2,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee defence: +6"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee defence: +12"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_combat_1_3",
+  "skill": "wh2_dlc11_skill_all_lord_self_blade_master",
+  "name": "Blade Master",
+  "tier": 3,
+  "indent": 2,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee attack: +6"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee attack: +12"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_combat_1_4",
+  "skill": "wh2_dlc11_skill_all_lord_self_self_indomitable",
+  "name": "Indomitable",
+  "tier": 4,
+  "indent": 2,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Leadership: +6"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Leadership: +12"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_combat_2",
+  "skill": "wh_main_skill_all_all_self_deadly_onslaught",
+  "name": "Deadly Onslaught",
+  "tier": 5,
+  "indent": 2,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Ability: \"Deadly Onslaught\""
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_combat_3_1",
+  "skill": "wh2_dlc11_skill_all_lord_self_wound-maker",
+  "name": "Wound-Maker",
+  "tier": 6,
+  "indent": 2,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Weapon strength: +10%"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Weapon strength: +20%"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_combat_3_2",
+  "skill": "wh2_dlc11_skill_all_lord_self_full_plate_armour",
+  "name": "Full Plate Armour",
+  "tier": 7,
+  "indent": 2,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Armour: +7"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Armour: +15"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_combat_3_3",
+  "skill": "wh2_dlc11_skill_all_lord_self_blade_shield",
+  "name": "Blade Shield",
+  "tier": 8,
+  "indent": 2,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee defence: +6"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee defence: +12"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_combat_3_4",
+  "skill": "wh2_dlc11_skill_wef_lord_self_expeditious_endeavour",
+  "name": "Expeditious Endeavour",
+  "tier": 9,
+  "indent": 2,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Speed: +7%"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Speed: +15%"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_combat_4",
+  "skill": "wh2_main_skill_def_malekith_gaze_of_malice",
+  "name": "Gaze of Malice",
+  "tier": 10,
+  "indent": 2,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Ability: \"Gaze of Malice\""
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_magic_0",
+  "skill": "wh2_main_skill_magic_dark_chillwind",
+  "name": "Chillwind",
+  "tier": 0,
+  "indent": 3,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Cooldown: -30% to \"Chillwind\"",
+     "Overcast spell: \"Chillwind Upgraded\""
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Cooldown: -50% to \"Chillwind\"",
+     "Miscast base chance: -15% for \"Chillwind Upgraded\"",
+     "Overcast spell: \"Chillwind Upgraded\"",
+     "Winds of Magic cost: -1 for \"Chillwind\"",
+     "Winds of Magic cost: -2 for \"Chillwind Upgraded\""
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_magic_1_4",
+  "skill": "wh2_main_skill_magic_dark_lore_attribute",
+  "name": "Spiteful Conjuration",
+  "tier": 1,
+  "indent": 3,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Passive ability: \"Spiteful Conjuration\""
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_magic_1_1",
+  "skill": "wh2_main_skill_magic_dark_power_of_darkness_lord",
+  "name": "Power of Darkness",
+  "tier": 2,
+  "indent": 3,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Cooldown: -50% to \"Power of Darkness\"",
+     "Spell: \"Power of Darkness\"",
+     "Winds of Magic cost: -1 for \"Power of Darkness\""
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_magic_1_2",
+  "skill": "wh2_main_skill_magic_dark_word_of_pain_lord",
+  "name": "Word of Pain",
+  "tier": 3,
+  "indent": 3,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Cooldown: -30% to \"Word of Pain\"",
+     "Spell: \"Word of Pain\"",
+     "Overcast spell: \"Word of Pain Upgraded\""
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Cooldown: -50% to \"Word of Pain\"",
+     "Miscast base chance: -15% for \"Word of Pain Upgraded\"",
+     "Overcast spell: \"Word of Pain Upgraded\"",
+     "Winds of Magic cost: -2 for \"Word of Pain\"",
+     "Winds of Magic cost: -3 for \"Word of Pain Upgraded\""
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_magic_1_3",
+  "skill": "wh2_main_skill_magic_dark_bladewind_lord",
+  "name": "Bladewind",
+  "tier": 4,
+  "indent": 3,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Cooldown: -30% to \"Bladewind\"",
+     "Spell: \"Bladewind\"",
+     "Overcast spell: \"Bladewind Upgraded\""
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Cooldown: -50% to \"Bladewind\"",
+     "Miscast base chance: -15% for \"Bladewind Upgraded\"",
+     "Overcast spell: \"Bladewind Upgraded\"",
+     "Winds of Magic cost: -2 for \"Bladewind\"",
+     "Winds of Magic cost: -2 for \"Bladewind Upgraded\""
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_magic_2",
+  "skill": "wh_main_skill_all_magic_all_06_evasion",
+  "name": "Evasion",
+  "tier": 5,
+  "indent": 3,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Passive ability: \"Evasion\""
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_magic_3_1",
+  "skill": "wh2_main_skill_magic_dark_doombolt_lord",
+  "name": "Doombolt",
+  "tier": 6,
+  "indent": 3,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Cooldown: -30% to \"Doombolt\"",
+     "Spell: \"Doombolt\"",
+     "Overcast spell: \"Doombolt Upgraded\""
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Cooldown: -50% to \"Doombolt\"",
+     "Miscast base chance: -15% for \"Doombolt Upgraded\"",
+     "Overcast spell: \"Doombolt Upgraded\"",
+     "Winds of Magic cost: -2 for \"Doombolt\"",
+     "Winds of Magic cost: -3 for \"Doombolt Upgraded\""
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_magic_3_2",
+  "skill": "wh2_main_skill_magic_dark_soul_stealer_lord",
+  "name": "Soul Stealer",
+  "tier": 7,
+  "indent": 3,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Cooldown: -50% to \"Soul Stealer\"",
+     "Spell: \"Soul Stealer\"",
+     "Winds of Magic cost: -4 for \"Soulstealer\""
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_magic_3_3",
+  "skill": "wh_main_skill_all_magic_all_07_earthing",
+  "name": "Earthing",
+  "tier": 8,
+  "indent": 3,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Miscast base chance: -15%"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_magic_3_4",
+  "skill": "wh_main_skill_all_magic_all_08_power_drain",
+  "name": "Magical Reserves",
+  "tier": 9,
+  "indent": 3,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Winds of Magic power reserve capacity: +5 [character_to_force_own_unseen]",
+     "Winds of Magic power reserve: +1 per turn [character_to_force_own_unseen]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_magic_4",
+  "skill": "wh_main_skill_all_magic_all_11_arcane_conduit",
+  "name": "Arcane Conduit",
+  "tier": 10,
+  "indent": 3,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Passive ability: \"Arcane Conduit\""
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_army_0",
+  "skill": "wh_main_skill_all_lord_battle_inspiring_presence",
+  "name": "Inspiring Presence",
+  "tier": 0,
+  "indent": 4,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Unit experience gain per turn: +100 [general_to_force_own]",
+     "Character's aura leadership effect: +5"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_army_1_1",
+  "skill": "wh2_main_skill_def_army_buff_basic_infantry",
+  "name": "Line Breaker",
+  "tier": 1,
+  "indent": 4,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee defence: +4 for Dreadspears, Bleakswords, Black Ark Corsairs and Darkshards units [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee attack: +4 for Dreadspears, Bleakswords, Black Ark Corsairs and Darkshards units [general_to_force_own]",
+     "Melee defence: +4 for Dreadspears, Bleakswords, Black Ark Corsairs and Darkshards units [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee attack: +6 for Dreadspears, Bleakswords, Black Ark Corsairs and Darkshards units [general_to_force_own]",
+     "Melee defence: +6 for Dreadspears, Bleakswords, Black Ark Corsairs and Darkshards units [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_army_1_2",
+  "skill": "wh2_main_skill_def_army_buff_missile",
+  "name": "Sheafmaster",
+  "tier": 2,
+  "indent": 4,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Ammunition: +8% for Darkshards, Black Ark Corsairs and Reaper Bolt Thrower units [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Ammunition: +12% for Darkshards, Black Ark Corsairs and Reaper Bolt Thrower units [general_to_force_own]",
+     "Reload time reduction: +4% for Darkshards, Black Ark Corsairs and Bolt Thrower units [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "Ammunition: +20% for Darkshards, Black Ark Corsairs and Reaper Bolt Thrower units [general_to_force_own]",
+     "Reload time reduction: +8% for Darkshards, Black Ark Corsairs and Bolt Thrower units [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_army_1_3",
+  "skill": "wh2_main_skill_def_army_buff_shades_riders",
+  "name": "Raid Leader",
+  "tier": 3,
+  "indent": 4,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Charge bonus: +6 for Shades, Dark Riders, Doomfire Warlocks and Scourgerunner Chariot units [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Charge bonus: +9 for Shades, Dark Riders, Doomfire Warlocks and Scourgerunner Chariot units [general_to_force_own]",
+     "Melee defence: +3 for Shades, Dark Riders, Doomfire Warlock and Scourgerunner Chariot units [general_to_force_own]",
+     "Missile strength: +6% for Shades, Dark Riders and Scourgerunner Chariot units [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "Charge bonus: +12 for Shades, Dark Riders, Doomfire Warlocks and Scourgerunner Chariot units [general_to_force_own]",
+     "Melee defence: +5 for Shades, Dark Riders, Doomfire Warlock and Scourgerunner Chariot units [general_to_force_own]",
+     "Missile strength: +8% for Shades, Dark Riders and Scourgerunner Chariot units [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_army_1_4",
+  "skill": "wh2_main_skill_def_army_buff_beasts",
+  "name": "Lash Master",
+  "tier": 4,
+  "indent": 4,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Weapon strength: +6% for Harpies, War Hydra, Kharibdyss, Wyrm, Sea Dragon, Black Dragon, Feral Manticore and Bloodwrack Medusae units [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Reload time reduction: +9% for Bloodwrack Medusae units [general_to_force_own]",
+     "Charge bonus: +9 for Harpies, War Hydra, Kharibdyss, Wyrm, Sea Dragon, Black Dragon, Feral Manticore and Bloodwrack Medusae units [general_to_force_own]",
+     "Weapon strength: +9% for Harpies, War Hydra, Kharibdyss, Wyrm, Sea Dragon, Black Dragon, Feral Manticore and Bloodwrack Medusae units [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "Reload time reduction: +12% for Bloodwrack Medusae units [general_to_force_own]",
+     "Charge bonus: +12 for Harpies, War Hydra, Kharibdyss, Wyrm, Sea Dragon, Black Dragon, Feral Manticore and Bloodwrack Medusae units [general_to_force_own]",
+     "Weapon strength: +12% for Harpies, War Hydra, Kharibdyss, Wyrm, Sea Dragon, Black Dragon, Feral Manticore and Bloodwrack Medusae units [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_army_1_5",
+  "skill": "wh2_main_skill_def_army_buff_coldones",
+  "name": "Knight Lord",
+  "tier": 5,
+  "indent": 4,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee attack: +4 for Cold One Knights, Cold One Dread Knights and Cold One Chariot units [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee attack: +4 for Cold One Knights, Cold One Dread Knights and Cold One Chariot units [general_to_force_own]",
+     "Melee defence: +4 for Cold One Knights, Cold One Dread Knights and Cold One Chariot units [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee attack: +6 for Cold One Knights, Cold One Dread Knights and Cold One Chariot units [general_to_force_own]",
+     "Melee defence: +6 for Cold One Knights, Cold One Dread Knights and Cold One Chariot units [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_army_1_6",
+  "skill": "wh2_main_skill_def_army_buff_elites",
+  "name": "Slaughterlord",
+  "tier": 6,
+  "indent": 4,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee attack: +4 for Witch Elves, Har Ganeth Executioners, Black Guard of Naggarond and Sisters of Slaughter units [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee attack: +4 for Witch Elves, Har Ganeth Executioners, Black Guard of Naggarond and Sisters of Slaughter units [general_to_force_own]",
+     "Melee defence: +4 for Witch Elves, Har Ganeth Executioners, Black Guard of Naggarond and Sisters of Slaughter units [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "Melee attack: +6 for Witch Elves, Har Ganeth Executioners, Black Guard of Naggarond and Sisters of Slaughter units [general_to_force_own]",
+     "Melee defence: +6 for Witch Elves, Har Ganeth Executioners, Black Guard of Naggarond and Sisters of Slaughter units [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_army_2",
+  "skill": "wh_main_skill_all_lord_battle_rally",
+  "name": "Rally!",
+  "tier": 7,
+  "indent": 4,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Ability: \"Rally!\""
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_army_3_1",
+  "skill": "wh2_main_skill_def_army_buff_cull_the_unworthy",
+  "name": "Cull the Unworthy",
+  "tier": 8,
+  "indent": 4,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Armour: +10 for Bleakswords, Dreadspears, Darkshards and Reaper Bolt Thrower units rank7 [general_to_force_own]",
+     "Missile strength: +12% for Darkshards and Reaper Bolt Thrower units rank7 [general_to_force_own]",
+     "Missile resistance: 15% for Bleakswords, Dreadspears, Darkshards and Reaper Bolt Thrower units rank7 [general_to_force_own]",
+     "Weapon strength: +12% for Bleakswords, Dreadspears, Darkshards and Reaper Bolt Thrower units rank7 [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_army_3_2",
+  "skill": "wh2_main_skill_def_army_buff_rewards_for_ravagers",
+  "name": "Ravager Rewards",
+  "tier": 9,
+  "indent": 4,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Armour: +10 for Black Ark Corsairs, Shades, Dark Riders, Doomfire Warlocks and Scourgerunner Chariot units rank7 [general_to_force_own]",
+     "Range: +15% for Black Ark Corsairs, Shades, Dark Riders and Scourgerunner Chariot units rank7 [general_to_force_own]",
+     "Speed: +10% for Black Ark Corsairs, Shades, Dark Riders, Doomfire Warlocks and Scourgerunner Chariot units rank7 [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_army_3_3",
+  "skill": "wh2_main_skill_def_army_buff_favour_the_fortunate",
+  "name": "Favour the Fortunate",
+  "tier": 10,
+  "indent": 4,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Armour: +5 for Black Guard of Naggarond, Har Ganeth Executioners, Cold One Knights, Cold One Dread Knights and Cold One Chariot units rank7 [general_to_force_own]",
+     "Charge bonus: +12 for Black Guard of Naggarond, Har Ganeth Executioners, Cold One Knights, Cold One Dread Knights and Cold One Chariot units rank7 [general_to_force_own]",
+     "Weapon strength: +12% for Black Guard of Naggarond, Har Ganeth Executioners, Cold One Knights, Cold One Dread Knights and Cold One Chariot units rank7 [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_army_3_4",
+  "skill": "wh2_main_skill_def_army_buff_confer_bloodlust",
+  "name": "Confer Bloodlust",
+  "tier": 11,
+  "indent": 4,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Physical resistance: 10% for Witch Elves, Harpies, War Hydra, Kharibdyss, Wyrm, Sea Dragon, Black Dragon, Feral Manticore, Sisters of Slaughter and Bloodwrack Medusae units rank7 [general_to_force_own]",
+     "Speed: +10% for Witch Elves, Harpies, War Hydra, Kharibdyss, Wyrm, Sea Dragon, Black Dragon, Feral Manticore, Sisters of Slaughter and Bloodwrack Medusae units rank7 [general_to_force_own]",
+     "Weapon strength: +12% for Witch Elves, Harpies, War Hydra, Kharibdyss, Wyrm, Sea Dragon, Black Dragon, Feral Manticore, Sisters of Slaughter and Bloodwrack Medusae units rank7 [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_army_4",
+  "skill": "wh_main_skill_chs_lord_battle_stand_or_die",
+  "name": "Stand or Die!",
+  "tier": 12,
+  "indent": 4,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Replaces: \"Rally!\"",
+     "Ability: \"Stand or Die!\""
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_campaign_0",
+  "skill": "wh_main_skill_all_lord_campaign_route_marcher",
+  "name": "Route Marcher",
+  "tier": 0,
+  "indent": 5,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Campaign movement range: +5%"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_campaign_1_1",
+  "skill": "wh_main_skill_emp_lord_campaign_iron_disciplinarian",
+  "name": "Iron Disciplinarian",
+  "tier": 1,
+  "indent": 5,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "public_order_effect: +1 [character_to_province_own]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "public_order_effect: +2 [character_to_province_own]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "public_order_effect: +3 [character_to_province_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_campaign_1_2",
+  "skill": "wh2_main_skill_def_campaign_dreaded_slaver",
+  "name": "Dreaded Slaver",
+  "tier": 2,
+  "indent": 5,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Casualties captured post-battle: +5% [character_to_force_own_unseen]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Casualties captured post-battle: +12% [character_to_force_own_unseen]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "Casualties captured post-battle: +25% [character_to_force_own_unseen]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_campaign_1_3",
+  "skill": "wh_main_skill_chs_lord_campaign_serve_or_die",
+  "name": "Serve or Die",
+  "tier": 3,
+  "indent": 5,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Recruitment cost: -5% for all units [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Recruitment cost: -10% for all units [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "Recruitment cost: -15% for all units [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_campaign_1_4",
+  "skill": "wh2_main_skill_def_campaign_infamous_raider",
+  "name": "Infamous Raider",
+  "tier": 4,
+  "indent": 5,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Income from looting settlements: +4% [character_to_character_own_armytext]",
+     "Income from raiding: +10% [general_to_force_own]",
+     "Income from sacking settlements: +4% [character_to_character_own_armytext]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Income from looting settlements: +9% [character_to_character_own_armytext]",
+     "Income from raiding: +20% [general_to_force_own]",
+     "Income from sacking settlements: +9% [character_to_character_own_armytext]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "Income from looting settlements: +15% [character_to_character_own_armytext]",
+     "Income from raiding: +30% [general_to_force_own]",
+     "Income from sacking settlements: +15% [character_to_character_own_armytext]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_campaign_2",
+  "skill": "wh2_main_skill_def_campaign_draftmaster",
+  "name": "Draftmaster",
+  "tier": 5,
+  "indent": 5,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Recruit rank: +1 for all units [general_to_force_own]",
+     "Local recruitment capacity: +1 [force_to_province_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_campaign_3_1",
+  "skill": "wh_main_skill_all_lord_campaign_lightning_strike",
+  "name": "Lightning Strike",
+  "tier": 6,
+  "indent": 5,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Enemy battle reinforcement time: +25% [general_to_force_own_unseen]",
+     "Battle reinforcement time: -10% [general_to_force_own_unseen]",
+     "Reinforcements supporting this army can have their arrival point adjusted by +250 metres without incurring any time penalty [general_to_force_own_unseen]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Enemy battle reinforcement time: +50% [general_to_force_own_unseen]",
+     "Battle reinforcement time: -20% [general_to_force_own_unseen]",
+     "Reinforcements supporting this army can have their arrival point adjusted by +600 metres without incurring any time penalty [general_to_force_own_unseen]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "Enemy battle reinforcement time: +50% [general_to_force_own_unseen]",
+     "Battle reinforcement time: -30% [general_to_force_own_unseen]",
+     "Reinforcements supporting this army can have their arrival point adjusted by +1000 metres without incurring any time penalty [general_to_force_own_unseen]",
+     "Enables lightning strike battles when reinforcements are present"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_campaign_3_2",
+  "skill": "wh_main_skill_emp_lord_campaign_quartermaster",
+  "name": "Quartermaster",
+  "tier": 7,
+  "indent": 5,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Upkeep: -2% [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Upkeep: -4% [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "Upkeep: -8% [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_campaign_3_3",
+  "skill": "wh2_main_skill_def_campaign_fleeting_shadow",
+  "name": "Fleeting Shadow",
+  "tier": 8,
+  "indent": 5,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Ambush success chance: +6% [general_to_force_own]",
+     "Ambush defence chance: +5% [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Ambush success chance: +16% [general_to_force_own]",
+     "Ambush defence chance: +10% [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "Attribute: Vanguard Deployment",
+     "Ambush success chance: +30% [general_to_force_own]",
+     "Ambush defence chance: +20% [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_campaign_3_4",
+  "skill": "wh2_main_skill_hef_campaign_elven_healing",
+  "name": "Elven Healing",
+  "tier": 9,
+  "indent": 5,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Casualty replenishment rate: +2% [general_to_force_own]",
+     "Attrition: -10% casualties suffered from all attrition [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "Casualty replenishment rate: +4% [general_to_force_own]",
+     "Attrition: -20% casualties suffered from all attrition [general_to_force_own]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "Casualty replenishment rate: +6% [general_to_force_own]",
+     "Attrition: -30% casualties suffered from all attrition [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_campaign_4",
+  "skill": "wh2_main_skill_LL_self_defense",
+  "name": "Renowned & Feared",
+  "tier": 10,
+  "indent": 5,
+  "visible": true,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Enemy Hero action success chance: -10%",
+     "Hero self-defence: +25% chance of wounding aggressors",
+     "Campaign movement range: +5%",
+     "Recruit rank: +1 for all units [general_to_force_own]",
+     "Upkeep: -4% [general_to_force_own]",
+     "Experience gain: +10% for units [general_to_force_own]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_magic_dummy",
+  "skill": "wh2_main_skill_magic_dark_chillwind_power_of_darkness_dummy",
+  "name": "Chillwind [HIDDEN]",
+  "tier": 11,
+  "indent": 3,
+  "visible": false,
+  "points_on_creation": 1,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Spell: \"Chillwind\"",
+     "Spell: \"Power of Darkness\""
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh2_main_skill_node_def_malekith_innate_01",
+  "skill": "wh2_main_skill_innate_def_malekith",
+  "name": "Witch King of Naggaroth",
+  "tier": 0,
+  "indent": 6,
+  "visible": false,
+  "points_on_creation": 1,
+  "unlocked_at_rank": 0,
+  "auto_levels": [],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "Construction cost: -10% for all buildings [character_to_region_own_provincewide]",
+     "Enemy leadership: -8 [general_to_force_enemy_regionwide]",
+     "public_order_effect: +10 [character_to_province_own]",
+     "Enemy leadership: -10 [character_to_force_enemy_regionwide]"
+    ]
+   }
+  ]
+ },
+ {
+  "node": "wh3_main_agent_action_scaling",
+  "skill": "wh3_main_skill_agent_action_success_scaling",
+  "name": "Agent action success modifer",
+  "tier": 0,
+  "indent": 99,
+  "visible": false,
+  "points_on_creation": 0,
+  "unlocked_at_rank": 0,
+  "auto_levels": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    11,
+    11
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    13,
+    13
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    16,
+    16
+   ],
+   [
+    17,
+    17
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    19,
+    19
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    21,
+    21
+   ],
+   [
+    22,
+    22
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    27,
+    27
+   ],
+   [
+    28,
+    28
+   ],
+   [
+    29,
+    29
+   ],
+   [
+    30,
+    30
+   ],
+   [
+    31,
+    31
+   ],
+   [
+    32,
+    32
+   ],
+   [
+    33,
+    33
+   ],
+   [
+    34,
+    34
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    37,
+    37
+   ],
+   [
+    38,
+    38
+   ],
+   [
+    39,
+    39
+   ],
+   [
+    40,
+    40
+   ],
+   [
+    41,
+    41
+   ],
+   [
+    42,
+    42
+   ],
+   [
+    43,
+    43
+   ],
+   [
+    44,
+    44
+   ],
+   [
+    45,
+    45
+   ],
+   [
+    46,
+    46
+   ],
+   [
+    47,
+    47
+   ],
+   [
+    48,
+    48
+   ],
+   [
+    49,
+    49
+   ]
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -1% (from skill)",
+     "[HIDDEN] Hero action success chance: +1% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 2,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -2% (from skill)",
+     "[HIDDEN] Hero action success chance: +2% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 3,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -3% (from skill)",
+     "[HIDDEN] Hero action success chance: +3% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 4,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -4% (from skill)",
+     "[HIDDEN] Hero action success chance: +4% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 5,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -5% (from skill)",
+     "[HIDDEN] Hero action success chance: +5% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 6,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -6% (from skill)",
+     "[HIDDEN] Hero action success chance: +6% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 7,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -7% (from skill)",
+     "[HIDDEN] Hero action success chance: +7% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 8,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -8% (from skill)",
+     "[HIDDEN] Hero action success chance: +8% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 9,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -9% (from skill)",
+     "[HIDDEN] Hero action success chance: +9% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 10,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -10% (from skill)",
+     "[HIDDEN] Hero action success chance: +10% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 11,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -11% (from skill)",
+     "[HIDDEN] Hero action success chance: +11% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 12,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -12% (from skill)",
+     "[HIDDEN] Hero action success chance: +12% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 13,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -13% (from skill)",
+     "[HIDDEN] Hero action success chance: +13% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 14,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -14% (from skill)",
+     "[HIDDEN] Hero action success chance: +14% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 15,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -15% (from skill)",
+     "[HIDDEN] Hero action success chance: +15% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 16,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -16% (from skill)",
+     "[HIDDEN] Hero action success chance: +16% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 17,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -17% (from skill)",
+     "[HIDDEN] Hero action success chance: +17% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 18,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -18% (from skill)",
+     "[HIDDEN] Hero action success chance: +18% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 19,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -19% (from skill)",
+     "[HIDDEN] Hero action success chance: +19% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 20,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -20% (from skill)",
+     "[HIDDEN] Hero action success chance: +20% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 21,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -21% (from skill)",
+     "[HIDDEN] Hero action success chance: +21% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 22,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -22% (from skill)",
+     "[HIDDEN] Hero action success chance: +22% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 23,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -23% (from skill)",
+     "[HIDDEN] Hero action success chance: +23% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 24,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -24% (from skill)",
+     "[HIDDEN] Hero action success chance: +24% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 25,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -25% (from skill)",
+     "[HIDDEN] Hero action success chance: +25% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 26,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -26% (from skill)",
+     "[HIDDEN] Hero action success chance: +26% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 27,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -27% (from skill)",
+     "[HIDDEN] Hero action success chance: +27% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 28,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -28% (from skill)",
+     "[HIDDEN] Hero action success chance: +28% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 29,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -29% (from skill)",
+     "[HIDDEN] Hero action success chance: +29% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 30,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -30% (from skill)",
+     "[HIDDEN] Hero action success chance: +30% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 31,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -31% (from skill)",
+     "[HIDDEN] Hero action success chance: +31% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 32,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -32% (from skill)",
+     "[HIDDEN] Hero action success chance: +32% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 33,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -33% (from skill)",
+     "[HIDDEN] Hero action success chance: +33% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 34,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -34% (from skill)",
+     "[HIDDEN] Hero action success chance: +34% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 35,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -35% (from skill)",
+     "[HIDDEN] Hero action success chance: +35% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 36,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -36% (from skill)",
+     "[HIDDEN] Hero action success chance: +36% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 37,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -37% (from skill)",
+     "[HIDDEN] Hero action success chance: +37% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 38,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -38% (from skill)",
+     "[HIDDEN] Hero action success chance: +38% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 39,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -39% (from skill)",
+     "[HIDDEN] Hero action success chance: +39% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 40,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -40% (from skill)",
+     "[HIDDEN] Hero action success chance: +40% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 41,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -41% (from skill)",
+     "[HIDDEN] Hero action success chance: +41% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 42,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -42% (from skill)",
+     "[HIDDEN] Hero action success chance: +42% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 43,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -43% (from skill)",
+     "[HIDDEN] Hero action success chance: +43% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 44,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -44% (from skill)",
+     "[HIDDEN] Hero action success chance: +44% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 45,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -45% (from skill)",
+     "[HIDDEN] Hero action success chance: +45% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 46,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -46% (from skill)",
+     "[HIDDEN] Hero action success chance: +46% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 47,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -47% (from skill)",
+     "[HIDDEN] Hero action success chance: +47% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 48,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -48% (from skill)",
+     "[HIDDEN] Hero action success chance: +48% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   },
+   {
+    "level": 49,
+    "unlock_rank": 0,
+    "effects": [
+     "[HIDDEN] Enemy Hero action success chance: -49% (from skill)",
+     "[HIDDEN] Hero action success chance: +49% (from skill)",
+     "chs_effect_chaos_dragon_damage_melee [general_to_force_own]",
+     "wh_lord_hero_cost_recruit_hidden [character_to_force_own_factionwide_MAP]",
+     "wh_lord_hero_cost_recruit_hidden_hidden [character_to_province_own_factionwide_MAP_unseen]"
+    ]
+   }
+  ]
+ }
+]

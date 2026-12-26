@@ -1,0 +1,685 @@
+[
+ {
+  "ror": {
+   "unit": "wh2_dlc10_def_cav_knights_of_the_ebon_claw_ror_0",
+   "name": "Knights of the Ebon Claw (Dread Knights)",
+   "men": 12,
+   "cost": 2400,
+   "rcost": 4800,
+   "upkeep": 600,
+   "ma": 45,
+   "md": 40,
+   "ld": 85,
+   "armour": "wh2_main_plate_125",
+   "charge": 70,
+   "dmg": 60,
+   "ap": 80,
+   "hp_model": 0,
+   "bonus_hp": 1100,
+   "attrs": [
+    "causes_fear",
+    "causes_terror",
+    "fatigue_immune",
+    "flanking_immune",
+    "guerrilla_deploy",
+    "hide_forest"
+   ],
+   "abil": [
+    "def_passive_aura_dread_glory",
+    "def_passive_main_1",
+    "wh2_main_faction_abilities_murderous_mastery",
+    "wh2_main_faction_abilities_murderous_prowess_indicator",
+    "wh2_main_unit_passive_primal_instincts",
+    "wh_passive_scaling_attack"
+   ],
+   "missile": "",
+   "cap": 1
+  },
+  "base": {
+   "unit": "wh2_main_def_cav_cold_one_knights_1",
+   "name": "Cold One Dread Knights",
+   "men": 32,
+   "cost": 2000,
+   "rcost": 4000,
+   "upkeep": 500,
+   "ma": 45,
+   "md": 45,
+   "ld": 80,
+   "armour": "wh2_main_plate_125",
+   "charge": 70,
+   "dmg": 30,
+   "ap": 60,
+   "hp_model": 0,
+   "bonus_hp": 500,
+   "attrs": [
+    "causes_fear",
+    "causes_terror",
+    "hide_forest"
+   ],
+   "abil": [
+    "def_passive_aura_dread_glory",
+    "def_passive_main_1",
+    "wh2_main_faction_abilities_murderous_mastery",
+    "wh2_main_faction_abilities_murderous_prowess",
+    "wh2_main_faction_abilities_murderous_prowess_indicator",
+    "wh2_main_unit_passive_primal_instincts",
+    "wh_passive_vigour"
+   ],
+   "missile": "",
+   "cap": 0
+  }
+ },
+ {
+  "ror": {
+   "unit": "wh2_dlc10_def_cav_raven_heralds_ror_0",
+   "name": "Raven Heralds (Dark Riders)",
+   "men": 40,
+   "cost": 1000,
+   "rcost": 2000,
+   "upkeep": 250,
+   "ma": 35,
+   "md": 25,
+   "ld": 65,
+   "armour": "wh2_main_leather_35",
+   "charge": 30,
+   "dmg": 30,
+   "ap": 5,
+   "hp_model": 0,
+   "bonus_hp": 200,
+   "attrs": [
+    "flying",
+    "guerrilla_deploy",
+    "hide_forest"
+   ],
+   "abil": [
+    "def_passive_main_1",
+    "wh2_main_faction_abilities_murderous_prowess",
+    "wh2_main_faction_abilities_murderous_prowess_indicator",
+    "wh_passive_close_aim"
+   ],
+   "missile": "wh2_main_def_repeater_crossbow_pegasus_ror_0",
+   "cap": 1
+  },
+  "base": {
+   "unit": "wh2_main_def_cav_dark_riders_0",
+   "name": "Dark Riders",
+   "men": 60,
+   "cost": 650,
+   "rcost": 1300,
+   "upkeep": 162,
+   "ma": 40,
+   "md": 25,
+   "ld": 60,
+   "armour": "wh2_main_leather_35",
+   "charge": 70,
+   "dmg": 25,
+   "ap": 10,
+   "hp_model": 0,
+   "bonus_hp": 165,
+   "attrs": [
+    "causes_fear",
+    "guerrilla_deploy",
+    "hide_forest"
+   ],
+   "abil": [
+    "def_passive_main_1",
+    "wh2_main_faction_abilities_murderous_prowess",
+    "wh2_main_faction_abilities_murderous_prowess_indicator"
+   ],
+   "missile": "",
+   "cap": -1
+  }
+ },
+ {
+  "ror": {
+   "unit": "wh2_dlc10_def_cav_slaanesh_harvesters_ror_0",
+   "name": "Slaanesh's Harvesters (Doomfire Warlocks)",
+   "men": 60,
+   "cost": 1300,
+   "rcost": 2600,
+   "upkeep": 325,
+   "ma": 45,
+   "md": 30,
+   "ld": 75,
+   "armour": "wh2_main_leather_15",
+   "charge": 40,
+   "dmg": 0,
+   "ap": 45,
+   "hp_model": 0,
+   "bonus_hp": 170,
+   "attrs": [
+    "guerrilla_deploy",
+    "hide_forest",
+    "strider"
+   ],
+   "abil": [
+    "def_passive_main_1",
+    "wh2_dlc10_spell_bound_soul_stealer_ror",
+    "wh2_dlc10_spell_bound_word_of_pain",
+    "wh2_main_faction_abilities_murderous_prowess",
+    "wh2_main_faction_abilities_murderous_prowess_indicator",
+    "wh3_main_unit_passive_soulscent",
+    "wh_main_unit_passive_frenzy"
+   ],
+   "missile": "",
+   "cap": 1
+  },
+  "base": {
+   "unit": "wh2_dlc10_def_cav_doomfire_warlocks_0",
+   "name": "Doomfire Warlocks",
+   "men": 60,
+   "cost": 1050,
+   "rcost": 2100,
+   "upkeep": 262,
+   "ma": 35,
+   "md": 25,
+   "ld": 65,
+   "armour": "wh2_main_leather_15",
+   "charge": 40,
+   "dmg": 30,
+   "ap": 15,
+   "hp_model": 0,
+   "bonus_hp": 170,
+   "attrs": [
+    "guerrilla_deploy",
+    "hide_forest",
+    "strider"
+   ],
+   "abil": [
+    "def_passive_main_1",
+    "wh2_dlc10_spell_bound_lesser_doombolt",
+    "wh2_dlc10_spell_bound_soulblight",
+    "wh2_main_faction_abilities_murderous_prowess",
+    "wh2_main_faction_abilities_murderous_prowess_indicator",
+    "wh_main_unit_passive_frenzy"
+   ],
+   "missile": "",
+   "cap": 0
+  }
+ },
+ {
+  "ror": {
+   "unit": "wh2_dlc10_def_inf_blades_of_the_blood_queen_ror_0",
+   "name": "Blades of the Blood Queen (Har Ganeth Executioners)",
+   "men": 100,
+   "cost": 2150,
+   "rcost": 4300,
+   "upkeep": 537,
+   "ma": 50,
+   "md": 35,
+   "ld": 95,
+   "armour": "wh2_main_plate_105",
+   "charge": 40,
+   "dmg": 30,
+   "ap": 45,
+   "hp_model": 0,
+   "bonus_hp": 180,
+   "attrs": [
+    "causes_fear",
+    "hide_forest",
+    "immune_to_psychology"
+   ],
+   "abil": [
+    "def_passive_main_1",
+    "wh2_dlc09_unit_passive_guardian",
+    "wh2_main_faction_abilities_murderous_mastery",
+    "wh2_main_faction_abilities_murderous_prowess_indicator",
+    "wh_main_unit_passive_frenzy",
+    "wh_pro04_unit_passive_guardian"
+   ],
+   "missile": "",
+   "cap": 1
+  },
+  "base": {
+   "unit": "wh2_main_def_inf_har_ganeth_executioners_0",
+   "name": "Har Ganeth Executioners",
+   "men": 60,
+   "cost": 1600,
+   "rcost": 3200,
+   "upkeep": 400,
+   "ma": 60,
+   "md": 35,
+   "ld": 85,
+   "armour": "wh2_main_plate_105",
+   "charge": 40,
+   "dmg": 30,
+   "ap": 45,
+   "hp_model": 0,
+   "bonus_hp": 225,
+   "attrs": [
+    "causes_fear",
+    "hide_forest",
+    "immune_to_psychology"
+   ],
+   "abil": [
+    "def_passive_main_1",
+    "wh2_main_faction_abilities_murderous_mastery",
+    "wh2_main_faction_abilities_murderous_prowess_indicator"
+   ],
+   "missile": "",
+   "cap": 0
+  }
+ },
+ {
+  "ror": {
+   "unit": "wh2_dlc10_def_inf_sisters_of_the_singing_doom_ror_0",
+   "name": "Sisters of the Singing Doom (Witch Elves)",
+   "men": 80,
+   "cost": 1300,
+   "rcost": 2600,
+   "upkeep": 325,
+   "ma": 70,
+   "md": 35,
+   "ld": 85,
+   "armour": "wh2_main_body_5",
+   "charge": 50,
+   "dmg": 35,
+   "ap": 20,
+   "hp_model": 0,
+   "bonus_hp": 130,
+   "attrs": [
+    "causes_fear",
+    "causes_terror",
+    "hide_forest"
+   ],
+   "abil": [
+    "def_active_scream",
+    "def_passive_madness_of_khaine",
+    "def_passive_main_1",
+    "wh2_main_faction_abilities_murderous_mastery",
+    "wh2_main_faction_abilities_murderous_prowess_indicator",
+    "wh3_dlc24_unit_abilities_witchbrew",
+    "wh_main_unit_passive_frenzy",
+    "wh_passive_vigour"
+   ],
+   "missile": "",
+   "cap": 1
+  },
+  "base": {
+   "unit": "wh2_main_def_inf_witch_elves_0",
+   "name": "Witch Elves",
+   "men": 80,
+   "cost": 1000,
+   "rcost": 2000,
+   "upkeep": 250,
+   "ma": 55,
+   "md": 30,
+   "ld": 75,
+   "armour": "wh2_main_body_5",
+   "charge": 50,
+   "dmg": 30,
+   "ap": 15,
+   "hp_model": 0,
+   "bonus_hp": 130,
+   "attrs": [
+    "hide_forest"
+   ],
+   "abil": [
+    "def_passive_madness_of_khaine",
+    "def_passive_main_1",
+    "wh2_main_faction_abilities_murderous_mastery",
+    "wh2_main_faction_abilities_murderous_prowess_indicator",
+    "wh3_dlc24_unit_abilities_witchbrew",
+    "wh_main_unit_passive_frenzy",
+    "wh_passive_vigour"
+   ],
+   "missile": "",
+   "cap": 0
+  }
+ },
+ {
+  "ror": {
+   "unit": "wh2_dlc10_def_inf_the_bolt_fiends_ror_0",
+   "name": "The Bolt-fiends (Darkshards \u2013 Shields)",
+   "men": 100,
+   "cost": 1000,
+   "rcost": 2000,
+   "upkeep": 250,
+   "ma": 20,
+   "md": 30,
+   "ld": 65,
+   "armour": "wh2_main_plate_50",
+   "charge": 5,
+   "dmg": 30,
+   "ap": 5,
+   "hp_model": 0,
+   "bonus_hp": 95,
+   "attrs": [
+    "hide_forest"
+   ],
+   "abil": [
+    "def_passive_main_1",
+    "wh2_main_faction_abilities_murderous_prowess",
+    "wh2_main_faction_abilities_murderous_prowess_indicator"
+   ],
+   "missile": "wh2_main_def_repeater_crossbow_ror_0",
+   "cap": 1
+  },
+  "base": {
+   "unit": "wh2_main_def_inf_darkshards_1",
+   "name": "Darkshards (Shields)",
+   "men": 100,
+   "cost": 675,
+   "rcost": 1350,
+   "upkeep": 168,
+   "ma": 20,
+   "md": 30,
+   "ld": 60,
+   "armour": "wh2_main_plate_50",
+   "charge": 10,
+   "dmg": 30,
+   "ap": 5,
+   "hp_model": 0,
+   "bonus_hp": 95,
+   "attrs": [
+    "hide_forest"
+   ],
+   "abil": [
+    "def_passive_main_1",
+    "wh2_main_faction_abilities_murderous_prowess",
+    "wh2_main_faction_abilities_murderous_prowess_indicator"
+   ],
+   "missile": "wh2_main_def_repeater_crossbow",
+   "cap": -1
+  }
+ },
+ {
+  "ror": {
+   "unit": "wh2_dlc10_def_inf_the_hellebronai_ror_0",
+   "name": "Iceblades (Bleakswords)",
+   "men": 100,
+   "cost": 1000,
+   "rcost": 2000,
+   "upkeep": 250,
+   "ma": 40,
+   "md": 55,
+   "ld": 80,
+   "armour": "wh2_main_plate_70",
+   "charge": 20,
+   "dmg": 30,
+   "ap": 10,
+   "hp_model": 0,
+   "bonus_hp": 155,
+   "attrs": [
+    "can_block_missiles_360",
+    "charge_defense",
+    "hide_forest"
+   ],
+   "abil": [
+    "def_passive_main_1",
+    "wh2_main_faction_abilities_murderous_prowess",
+    "wh2_main_faction_abilities_murderous_prowess_indicator",
+    "wh_dlc04_unit_passive_chilling_aura"
+   ],
+   "missile": "",
+   "cap": 1
+  },
+  "base": {
+   "unit": "wh2_main_def_inf_bleakswords_0",
+   "name": "Bleakswords",
+   "men": 100,
+   "cost": 600,
+   "rcost": 1200,
+   "upkeep": 150,
+   "ma": 40,
+   "md": 35,
+   "ld": 70,
+   "armour": "wh2_main_plate_60",
+   "charge": 20,
+   "dmg": 30,
+   "ap": 10,
+   "hp_model": 0,
+   "bonus_hp": 145,
+   "attrs": [
+    "hide_forest"
+   ],
+   "abil": [
+    "def_passive_main_1",
+    "wh2_main_faction_abilities_murderous_prowess",
+    "wh2_main_faction_abilities_murderous_prowess_indicator"
+   ],
+   "missile": "",
+   "cap": -1
+  }
+ },
+ {
+  "ror": {
+   "unit": "wh2_dlc10_def_mon_chill_of_sontar_ror_0",
+   "name": "Chill of Sontar (War Hydra)",
+   "men": 1,
+   "cost": 2300,
+   "rcost": 4600,
+   "upkeep": 575,
+   "ma": 55,
+   "md": 35,
+   "ld": 75,
+   "armour": "wh2_main_body_70",
+   "charge": 40,
+   "dmg": 200,
+   "ap": 450,
+   "hp_model": 0,
+   "bonus_hp": 13000,
+   "attrs": [
+    "causes_fear",
+    "causes_terror"
+   ],
+   "abil": [
+    "def_passive_hydra_regen",
+    "wh2_dlc10_unit_abilities_frost_breath",
+    "wh2_main_unit_passive_another_takes_its_place",
+    "wh3_main_unit_passive_single_entity",
+    "wh_main_unit_passive_regeneration"
+   ],
+   "missile": "",
+   "cap": 1
+  },
+  "base": {
+   "unit": "wh2_main_def_mon_war_hydra",
+   "name": "War Hydra",
+   "men": 1,
+   "cost": 2000,
+   "rcost": 4000,
+   "upkeep": 500,
+   "ma": 55,
+   "md": 25,
+   "ld": 65,
+   "armour": "wh2_main_body_50",
+   "charge": 40,
+   "dmg": 550,
+   "ap": 200,
+   "hp_model": 0,
+   "bonus_hp": 11000,
+   "attrs": [
+    "causes_fear",
+    "causes_terror"
+   ],
+   "abil": [
+    "def_passive_hydra_regen",
+    "wh2_main_unit_abilities_fiery_breath",
+    "wh2_main_unit_passive_another_takes_its_place",
+    "wh3_main_unit_passive_single_entity",
+    "wh_main_unit_passive_regeneration"
+   ],
+   "missile": "",
+   "cap": 0
+  }
+ },
+ {
+  "ror": {
+   "unit": "wh2_dlc14_def_cav_scourgerunner_chariot_ror_0",
+   "name": "Ravagers of Rakarth (Scourgerunner Chariots)",
+   "men": 12,
+   "cost": 1300,
+   "rcost": 2600,
+   "upkeep": 325,
+   "ma": 35,
+   "md": 30,
+   "ld": 75,
+   "armour": "wh2_main_plate_80",
+   "charge": 50,
+   "dmg": 25,
+   "ap": 15,
+   "hp_model": 0,
+   "bonus_hp": 2000,
+   "attrs": [
+    "hide_forest",
+    "mounted_fire_move"
+   ],
+   "abil": [
+    "def_passive_main_1",
+    "wh2_dlc14_unit_passive_barbed_net",
+    "wh2_main_faction_abilities_murderous_prowess",
+    "wh2_main_faction_abilities_murderous_prowess_indicator"
+   ],
+   "missile": "wh2_dlc14_def_harpoon_scourgerunner_chariot_ror",
+   "cap": 1
+  },
+  "base": {
+   "unit": "wh2_dlc14_def_cav_scourgerunner_chariot_0",
+   "name": "Scourgerunner Chariots",
+   "men": 12,
+   "cost": 1000,
+   "rcost": 2000,
+   "upkeep": 250,
+   "ma": 30,
+   "md": 25,
+   "ld": 65,
+   "armour": "wh2_main_plate_80",
+   "charge": 50,
+   "dmg": 25,
+   "ap": 15,
+   "hp_model": 0,
+   "bonus_hp": 2000,
+   "attrs": [
+    "hide_forest",
+    "mounted_fire_move"
+   ],
+   "abil": [
+    "def_passive_main_1",
+    "wh2_main_faction_abilities_murderous_prowess",
+    "wh2_main_faction_abilities_murderous_prowess_indicator"
+   ],
+   "missile": "wh2_dlc14_def_harpoon_scourgerunner_chariot",
+   "cap": 0
+  }
+ },
+ {
+  "ror": {
+   "unit": "wh2_dlc14_def_inf_harpies_ror_0",
+   "name": "The Crows of Khaine (Harpies)",
+   "men": 60,
+   "cost": 850,
+   "rcost": 1700,
+   "upkeep": 212,
+   "ma": 40,
+   "md": 35,
+   "ld": 60,
+   "armour": "wh2_main_leather_15",
+   "charge": 20,
+   "dmg": 40,
+   "ap": 5,
+   "hp_model": 0,
+   "bonus_hp": 145,
+   "attrs": [
+    "causes_fear",
+    "flying",
+    "guerrilla_deploy"
+   ],
+   "abil": [
+    "def_passive_main_1",
+    "wh2_dlc14_unit_passive_crowfeast",
+    "wh_passive_vigour"
+   ],
+   "missile": "",
+   "cap": 1
+  },
+  "base": {
+   "unit": "wh2_main_def_inf_harpies",
+   "name": "Harpies",
+   "men": 60,
+   "cost": 500,
+   "rcost": 1000,
+   "upkeep": 125,
+   "ma": 35,
+   "md": 35,
+   "ld": 50,
+   "armour": "wh2_main_leather_15",
+   "charge": 20,
+   "dmg": 40,
+   "ap": 5,
+   "hp_model": 0,
+   "bonus_hp": 145,
+   "attrs": [
+    "flying",
+    "guerrilla_deploy"
+   ],
+   "abil": [
+    "def_passive_main_1",
+    "wh_passive_vigour"
+   ],
+   "missile": "",
+   "cap": -1
+  }
+ },
+ {
+  "ror": {
+   "unit": "wh2_dlc14_def_mon_bloodwrack_medusa_ror_0",
+   "name": "The Siren of Red Ruin (Bloodwrack Medusa)",
+   "men": 1,
+   "cost": 1800,
+   "rcost": 3600,
+   "upkeep": 450,
+   "ma": 60,
+   "md": 30,
+   "ld": 75,
+   "armour": "wh2_main_body_50",
+   "charge": 60,
+   "dmg": 100,
+   "ap": 300,
+   "hp_model": 0,
+   "bonus_hp": 8250,
+   "attrs": [
+    "causes_fear",
+    "causes_terror",
+    "ignore_imbue_contact_effects_enemy"
+   ],
+   "abil": [
+    "wh2_dlc14_unit_abilities_wail_of_malice",
+    "wh2_main_faction_abilities_murderous_prowess",
+    "wh2_main_faction_abilities_murderous_prowess_indicator",
+    "wh3_main_unit_passive_single_entity"
+   ],
+   "missile": "wh2_dlc14_def_medusa_gaze",
+   "cap": 1
+  },
+  "base": {
+   "unit": "wh2_dlc14_def_mon_bloodwrack_medusa_0",
+   "name": "Bloodwrack Medusa",
+   "men": 1,
+   "cost": 1400,
+   "rcost": 2800,
+   "upkeep": 350,
+   "ma": 50,
+   "md": 30,
+   "ld": 65,
+   "armour": "wh2_main_body_50",
+   "charge": 60,
+   "dmg": 100,
+   "ap": 300,
+   "hp_model": 0,
+   "bonus_hp": 8250,
+   "attrs": [
+    "causes_fear",
+    "causes_terror",
+    "ignore_imbue_contact_effects_enemy"
+   ],
+   "abil": [
+    "wh2_main_faction_abilities_murderous_prowess",
+    "wh2_main_faction_abilities_murderous_prowess_indicator",
+    "wh3_main_unit_passive_single_entity"
+   ],
+   "missile": "wh2_dlc14_def_medusa_gaze",
+   "cap": 0
+  }
+ }
+]

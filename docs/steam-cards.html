@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Steam gallery cards</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;700&family=Grenze+Gotisch:wght@600;700&display=swap">
+<link rel="stylesheet" href="system.css">
+<style>
+/* 1920x1080 stills for the Workshop gallery, drawn from the same data as the page. Open with #growth, #spells ... */
+body{width:1920px;height:1080px;overflow:hidden;font-size:27px;background:var(--night)}
+main{width:1920px;height:1080px;padding:52px 72px 40px;display:flex;flex-direction:column;background-size:cover;background-position:center}
+h2{font-size:84px}main>p{max-width:none;font-size:30px;color:var(--moon);margin-top:10px}
+.g{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:20px 72px;margin-top:26px;align-content:start}
+.pane{background:rgb(14 10 21/.88);padding:20px 34px 24px}
+.ba{padding:9px 0;gap:5px 20px}.ba b{font-size:36px;line-height:1}.ba i{height:11px}.key{margin:0 0 6px}.key span::before{width:20px;height:20px}
+h3{font-size:42px;margin-bottom:8px}
+.spells{grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}.spell ol{display:none}.pic img{aspect-ratio:16/6.6}.pic h3{font-size:42px;margin:0}.pic>small{font-size:22px}
+.duel{font-size:21px;padding:8px 22px 18px;grid-template-columns:1fr 1.15fr 96px;gap:14px}.duel small{font-size:20px}.duel s,.duel b{font-size:58px}
+.tight .ba{padding:4px 0;gap:2px 20px;line-height:1.3}.tight .ba b{font-size:31px}.tight .ba i{height:8px}
+.rows li{padding:10px 0}.rows b{color:var(--fire)}
+</style>
+</head>
+<body>
+<main id="card"></main>
+<script src="data.js"></script>
+<script>
+{
+const key = '<div class="key"><span style="--c:var(--steel)">Plain SFO</span><span style="--c:#a83a63">Level 50</span><span style="--c:var(--fire)">Level 75</span></div>';
+const two = (a, b) => `<div class="g"><div class="pane">${a}</div><div class="pane">${b}</div></div>`;
+const rows = a => `<ul class="rows">${a.map(([n, v]) => `<li><span>${n}</span><b>${v}</b></li>`).join('')}</ul>`;
+const bg = n => `linear-gradient(rgb(14 10 21/.72),rgb(14 10 21/.6)),url(art/${n}.jpg)`;
+const cards = {
+  growth: [bg('citadel'), 'Every level makes Malekith stronger', 'Before and after, without skills or items. Level 75 needs the separate level cap mod.',
+    () => two(`<h3>On Seraphon</h3>${key}${WKU.king('On Seraphon', [50, 75])}`, `<h3>On foot</h3>${key}${WKU.king('On foot', [50, 75])}`)],
+  spells: ['none', 'Six spells that evolve twice', 'Plain SFO against level 60. Circles compare the blast radius.',
+    () => `<div class="spells">${WKU.spells.map(s => WKU.spell(s, 60, '')).join('')}</div>`],
+  regiments: [bg('regiments'), 'Regiments of Renown worth the name', 'All 11 grow with Malekith and with their own rank. They cost half the upkeep and start 5 ranks higher.',
+    () => two(`<h3>Blades of the Blood Queen</h3><div class="key"><span style="--c:var(--steel)">Plain SFO</span><span style="--c:#a83a63">Level 50, rank 5</span><span style="--c:var(--fire)">Level 75, rank 9</span></div>${WKU.regiment(3, [[50, 5], [75, 9]])}`,
+      `<h3>Chill of Sontar</h3><div class="key"><span style="--c:var(--steel)">Plain SFO</span><span style="--c:#a83a63">Level 50, rank 5</span><span style="--c:var(--fire)">Level 75, rank 9</span></div>${WKU.regiment(7, [[50, 5], [75, 9]])}`)],
+  heroes: [bg('sorcery'), "Heroes at his side don't die", 'Wounded instead of killed, and stronger with every level Malekith gains, while they stay in his army.',
+    () => two(`<h3>Sorceress</h3>${key}${WKU.court('Sorceress', [50, 75])}`, `<h3>Master</h3>${key}${WKU.court('Master', [50, 75])}`)],
+  skills: [bg('citadel'), 'A skill tree without filler', 'Campaign skills, Winds of Magic skills and the chariot are gone. What is left is stronger.',
+    () => two(`<h3>Personal skills, fully ranked</h3><div class="key"><span style="--c:var(--steel)">Plain SFO</span><span style="--c:var(--fire)">With the mod</span></div>${WKU.skills()}`, `<h3>11 new skills</h3>${rows(WKU.fresh)}`)],
+  techs: [bg('regiments'), 'All 119 technologies help his armies', '69 are multiplied. The other 50 keep their effects and add a Tithe to every army.',
+    () => two(`<h3>What one technology gives</h3>${key}${WKU.tech([50, 75])}`, `<h3>The Tithe, all 50 researched</h3><div class="key"><span style="--c:var(--steel)">Plain SFO</span><span style="--c:var(--fire)">With the mod</span></div>${WKU.tithe()}`)],
+};
+const [back, title, sub, fill] = cards[location.hash.slice(1)] || cards.growth, m = document.getElementById('card');
+m.style.backgroundImage = back;
+if (['growth', 'heroes', ''].includes(location.hash.slice(1))) m.className = 'tight';
+m.innerHTML = `<h2>${title}</h2><p>${sub}</p>${fill()}`;
+}
+</script>
+</body>
+</html>

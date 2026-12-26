@@ -1,0 +1,114 @@
+/* Witch King Unbound design system. Documented in design-system.html */
+:root{
+  color-scheme:dark;
+  --night:#0e0a15;      /* page ground */
+  --iron:#1a1425;       /* raised ground */
+  --royal:#3c1c63;      /* large fields: the king's cloak */
+  --royal-deep:#291245; /* wells inside royal fields */
+  --moon:#eeeaf5;       /* headings, figures */
+  --frost:#c3bbd2;      /* reading text */
+  --steel:#8d86a0;      /* always plain SFO */
+  --fire:#ff4f7b;       /* always what the mod adds */
+  --edge:#43375a;       /* hairlines */
+  --display:"Grenze Gotisch","UnifrakturCook",Georgia,serif;
+  --text:"Alegreya Sans","Gill Sans",Calibri,sans-serif;
+  --blade:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,18px 100%,0 calc(100% - 18px));
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--night);color:var(--frost);font:400 18px/1.55 var(--text);font-variant-numeric:lining-nums;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}ul{padding:0;list-style:none}
+h1,h2,h3{font-family:var(--display);color:var(--moon);line-height:1.02;text-wrap:balance}
+h1{font-size:clamp(52px,8.5vw,116px);font-weight:700;line-height:.88}
+h2{font-size:clamp(38px,5vw,62px);font-weight:600}
+h3{font-size:28px;font-weight:600}
+p{max-width:62ch}b{color:var(--moon);font-weight:700}
+a{color:var(--moon);text-underline-offset:4px;text-decoration-color:var(--fire)}
+:focus-visible{outline:3px solid var(--fire);outline-offset:3px}
+
+/* bands: full-width fields with a barbed upper edge */
+.band{position:relative;padding:clamp(56px,7vw,104px) max(5vw,18px)}
+.in{max-width:1200px;margin:auto}
+.royal{background:var(--royal)}.iron{background:var(--iron)}.night{background:var(--night)}
+.royal,.royal p{color:#ddd3ec}
+.barb::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:clamp(22px,3.4vw,46px);background:inherit;pointer-events:none;
+  clip-path:polygon(0 100%,0 62%,5% 84%,7% 30%,9% 82%,21% 66%,23.5% 0,26% 70%,40% 88%,42% 44%,44% 86%,61% 72%,63.5% 12%,66% 74%,79% 88%,81% 36%,83% 84%,94% 70%,96% 20%,98% 78%,100% 66%,100% 100%)}
+.lead{font-size:clamp(19px,1.7vw,22px);margin-top:18px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px);align-items:start}
+.gap{margin-top:clamp(32px,4vw,56px)}
+
+/* art band: painting under a field-coloured fade */
+.art{position:relative;background:var(--night) center/cover no-repeat;min-height:clamp(320px,46vw,640px);display:flex;align-items:flex-end;padding:0 max(5vw,18px) clamp(56px,6vw,84px)}
+.art::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--night) 6%,rgb(14 10 21/.82) 38%,transparent 82%)}
+.art>.in{position:relative;z-index:1;margin:0 auto}.art .lead{color:var(--moon)}
+
+/* controls */
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 30px;background:var(--fire);color:#1b0510;font:700 19px var(--text);text-decoration:none;clip-path:var(--blade)}
+.btn.ghost{background:var(--royal);color:var(--moon)}
+.btn.small{min-height:44px;padding:0 20px;font-size:17px}
+.btn:hover{filter:brightness(1.12)}
+.level{position:sticky;top:0;z-index:5;background:var(--night);border-bottom:1px solid var(--edge);padding:10px max(5vw,18px)}
+.level .in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 24px;align-items:center}
+.level label{font-size:17px;color:var(--moon)}.level output{font:600 38px/1 var(--display);color:var(--fire);display:inline-block;min-width:1.6em;margin-left:8px}
+input[type=range]{appearance:none;width:100%;height:44px;background:transparent;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:6px;background:linear-gradient(90deg,var(--fire) var(--p,50%),var(--edge) 0)}
+input[type=range]::-moz-range-track{height:6px;background:var(--edge)}input[type=range]::-moz-range-progress{height:6px;background:var(--fire)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:24px;height:34px;margin-top:-14px;background:var(--moon);clip-path:polygon(50% 0,100% 40%,50% 100%,0 40%)}
+input[type=range]::-moz-range-thumb{width:24px;height:34px;border:0;border-radius:0;background:var(--moon);clip-path:polygon(50% 0,100% 40%,50% 100%,0 40%)}
+
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:28px}
+.figs b{display:block;font:600 clamp(44px,4.2vw,58px)/1 var(--display)}
+
+/* before and after: steel = plain SFO, fire = with the mod. Both bars start at zero. */
+.ba{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:9px 0}
+.ba .v{white-space:nowrap}.ba s,.duel s{color:var(--steel);text-decoration:none}.ba b{font-size:21px;color:var(--fire)}
+.royal .ba s{color:#b3a5cc}
+.ba div{grid-column:1/-1;display:grid;gap:2px}
+.ba i{height:8px;background:var(--steel)}.ba i.mid{background:#a83a63}.ba i.after{background:var(--fire)}
+.key{display:flex;flex-wrap:wrap;gap:6px 24px;margin:18px 0 8px}.key span::before{content:"";display:inline-block;width:14px;height:14px;background:var(--c);margin-right:9px}
+
+/* pickers */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+button{font:inherit;color:inherit;border:0;cursor:pointer}
+.tabs button{min-height:44px;padding:0 18px;background:var(--iron);color:var(--frost);clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))}
+.tabs button[aria-pressed=true]{background:var(--moon);color:var(--night);font-weight:700}
+select{font:inherit;min-height:48px;width:100%;margin-top:18px;padding:0 14px;background:var(--royal-deep);color:var(--moon);border:1px solid #5d3b8a}
+
+/* spell card: painting, before against after, then its three forms */
+.spells{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.spell{background:var(--iron);clip-path:var(--blade);display:flex;flex-direction:column}
+.pic{position:relative}.pic img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.pic img[src*=final]{object-position:50% 12%}
+.pic::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,var(--iron))}
+.pic h3{position:absolute;left:24px;bottom:6px;z-index:1;font-size:36px}.pic>small{position:absolute;z-index:1;left:0;top:0;padding:6px 16px;background:var(--night);color:var(--moon);font-size:16px}
+.duel{display:grid;grid-template-columns:1fr 1.2fr 100px;gap:18px;padding:12px 24px 18px;line-height:1.25;font-size:16px;flex:1}
+.duel small{display:block;font-size:16px;color:var(--moon)}.duel s,.duel b{display:block;font:600 50px/1.1 var(--display)}.duel b{color:var(--fire)}
+.duel figure{text-align:center}.duel svg{width:80px;height:80px;margin:auto;display:block}
+.spell ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.spell li{background:#241c33;font-size:15px;line-height:1.25;opacity:.75}.spell li img{width:100%;height:58px;object-fit:cover}
+.spell li span{display:block;padding:8px 10px 14px 14px}.spell li b{display:block;font-size:16px}
+.spell li.on{opacity:1;background:var(--fire);color:#2a0615}.spell li.on b{color:#1b0510}
+
+/* columns that pick a unit rank */
+.cols{display:flex;gap:6px;align-items:flex-end;height:300px}
+.cols button{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;padding:0;background:none;text-align:center;font-size:16px}
+.cols i{background:#a83a63;margin:6px 0;border-radius:4px 4px 0 0}.cols b{font-size:18px}
+.cols [aria-pressed=true] i{background:var(--fire)}.cols [aria-pressed=true]{color:var(--moon);font-weight:700}.cols button:hover i{background:var(--fire)}
+
+/* lists */
+.rows li{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--edge)}
+.royal .rows li{border-color:#5d3b8a}.rows li b{text-align:right}
+.gems{display:flex;flex-wrap:wrap;gap:7px}.gems i{width:17px;height:23px;background:var(--fire);clip-path:polygon(50% 0,100% 40%,50% 100%,0 40%)}.gems i.t{background:var(--steel)}
+.miles li{padding:10px 0 10px 36px;position:relative;color:var(--steel)}.miles li::before{content:"";position:absolute;left:4px;top:13px;width:14px;height:20px;background:var(--edge);clip-path:polygon(50% 0,100% 40%,50% 100%,0 40%)}
+.miles li.on{color:var(--moon)}.miles li.on::before{background:var(--fire)}
+.seal{background:var(--royal);color:#ddd3ec;padding:26px 30px;clip-path:var(--blade)}
+
+@media(max-width:820px){
+  .two,.spells{grid-template-columns:minmax(0,1fr)}
+  .level output{font-size:30px}.cols{gap:3px;height:240px}.cols b{font-size:15px}
+  .duel{grid-template-columns:1fr 1fr;padding:10px 16px 16px;gap:12px}.duel s,.duel b{font-size:40px}.duel figure{grid-column:1/-1;display:flex;align-items:center;gap:14px}.duel svg{margin:0}
+  .pic h3{left:16px;font-size:30px}.spell li span{padding:8px 6px 14px 8px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
